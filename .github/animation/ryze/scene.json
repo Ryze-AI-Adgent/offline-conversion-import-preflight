@@ -1,0 +1,50 @@
+{
+  "id": "N05",
+  "title": "Offline conversion import preflight",
+  "prompt": "Check the CSV before importing conversions.",
+  "left_title": "Manual row review",
+  "right_title": "Local preflight CLI",
+  "left_steps": [
+    "Open the event, click and action exports",
+    "Compare conversion times and action names",
+    "Mark duplicate and invalid rows"
+  ],
+  "right_steps": [
+    "Select events, clicks and actions CSVs",
+    "Run preflight.py to label source lines"
+  ],
+  "left_note": "Only review readiness before a real upload.",
+  "right_note": "Synthetic validation; no ads upload.",
+  "right_kind": "verified_local",
+  "result_title": "Six-row GCLID conversion batch",
+  "result_caption": "Local example · synthetic data",
+  "rows": [
+    [
+      "Ready",
+      "2 rows"
+    ],
+    [
+      "Rejected",
+      "4 rows"
+    ],
+    [
+      "Duplicate",
+      "CSV line 5"
+    ]
+  ],
+  "evidence": "README.md#quick-start; preflight.py; examples/events.csv",
+  "icon": "googleads.png",
+  "left_action": "files",
+  "files": [
+    "events.csv",
+    "clicks.csv"
+  ],
+  "left_origin": "Files shown: 2 of 3",
+  "left_target": "Line-by-line review",
+  "left_button": "Verify rows",
+  "right_actor": "Import check CLI",
+  "right_state": "Events, clicks and actions selected",
+  "right_button": "Validate import",
+  "right_progress": "Checking times and action names",
+  "right_done": "2 ready, 4 rejected"
+}

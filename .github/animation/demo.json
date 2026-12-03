@@ -1,0 +1,31 @@
+{
+  "title": "Preflight a conversion-import CSV",
+  "mode": "Local Python / synthetic clicks and conversion actions",
+  "command": "python -B preflight.py --actions examples/actions.csv --clicks examples/clicks.csv examples/events.csv",
+  "result": [
+    [
+      "green",
+      "2 ready  /  4 rejected"
+    ],
+    [
+      "amber",
+      "line 5: DUPLICATE_CONVERSION"
+    ],
+    [
+      "amber",
+      "line 6: CONVERSION_BEFORE_CLICK"
+    ],
+    [
+      "amber",
+      "line 7: MISSING_TIMEZONE"
+    ],
+    [
+      "amber",
+      "line 8: UNKNOWN_ACTION"
+    ]
+  ],
+  "exit_code": 2,
+  "footer": "Selected fields from the actual output of the synthetic fixture.",
+  "alt": "The import preflight accepts two rows and gives four different reasons with line numbers.",
+  "capture_source_commit": "50ed973e042536473e04edfca084694143648fa5"
+}

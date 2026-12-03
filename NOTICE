@@ -1,0 +1,14 @@
+Offline Conversion Import Preflight
+Copyright (c) 2026 guyfinland60-cpu
+
+Original Python implementation and synthetic fixture for the Ryze GitHub
+portfolio. Distributed under MIT. No Google code or template workbook is
+redistributed. Google Ads is a Google product.
+
+Field names and narrow input profile reference Google Ads Help article 7014069.
+The deduplication rule references article 15081888. The legacy API sample
+documents the strict requirement for a conversion time after its click time.
+Sources checked on 2026-12-02:
+https://support.google.com/google-ads/answer/7014069?hl=en
+https://support.google.com/google-ads/answer/15081888?hl=en
+https://developers.google.com/google-ads/api/samples/upload-offline-conversion

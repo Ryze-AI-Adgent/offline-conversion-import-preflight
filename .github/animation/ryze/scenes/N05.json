@@ -1,0 +1,58 @@
+{
+  "id": "N05",
+  "title": "Offline conversion import preflight",
+  "prompt": "Check the CSV before importing conversions.",
+  "left_title": "Manual row review",
+  "right_title": "Ryze AI + local workflow",
+  "left_steps": [
+    "Retrieve events.csv",
+    "Retrieve clicks.csv",
+    "Retrieve actions.csv"
+  ],
+  "right_steps": [
+    "Select events, clicks and actions CSVs",
+    "Run preflight.py to label source lines"
+  ],
+  "left_note": "Only review readiness before a real upload.",
+  "right_note": "Synthetic validation; no ads upload.",
+  "right_kind": "related",
+  "result_title": "Six-row GCLID conversion batch",
+  "result_caption": "Local example · synthetic data",
+  "rows": [
+    [
+      "Ready",
+      "2 rows"
+    ],
+    [
+      "Rejected",
+      "4 rows"
+    ],
+    [
+      "Duplicate",
+      "CSV line 5"
+    ]
+  ],
+  "evidence": "README.md#quick-start; preflight.py; examples/events.csv",
+  "icon": "googleads.png",
+  "left_action": "files",
+  "files": [
+    "events.csv",
+    "clicks.csv",
+    "actions.csv"
+  ],
+  "left_origin": "Files shown: 2 of 3",
+  "left_target": "Line-by-line review",
+  "left_button": "Verify rows",
+  "right_actor": "Ryze AI",
+  "right_state": "Connected in sample",
+  "right_button": "Validate import",
+  "right_progress": "Review account context alongside local import checks",
+  "right_done": "Review account context alongside local import checks",
+  "left_transfer_mode": "local",
+  "right_platform": "Google Ads",
+  "right_workflow": "related",
+  "right_prompt": "Check conversion actions and account results",
+  "right_connect_button": "Connect source",
+  "right_result_title": "Local result: Six-row GCLID conversion batch",
+  "right_result_context": "Local tool output"
+}

@@ -1,0 +1,8 @@
+Parameters:TimeZone=+0000
+Google Click ID,Conversion Name,Conversion Time,Conversion Value,Conversion Currency
+synthetic-click-1,Lead qualified,2026-01-05 11:00:00+0000,100,USD
+synthetic-click-1,Lead qualified,2026-01-05 12:00:00+0000,150,USD
+synthetic-click-1,Lead qualified,2026-01-05 06:00:00-0500,100,USD
+synthetic-click-1,Lead qualified,2026-01-05 09:00:00+0000,100,USD
+synthetic-click-1,Lead qualified,2026-01-05 13:00:00,100,USD
+synthetic-click-1,Wrong action,2026-01-05 14:00:00+0000,100,USD
